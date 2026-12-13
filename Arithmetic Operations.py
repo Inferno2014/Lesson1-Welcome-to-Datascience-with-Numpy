@@ -1,0 +1,13 @@
+import numpy as np
+a = np.arange(9,dtype=float).reshape(3,3)
+print(a)
+b = np.array([10,10,10])
+print(b)
+print('Add the two arrays:')
+print(np.add(a,b))
+print('Subtract the two arrays:')
+print(np.subtract(a,b))
+print('Multiply the two arrays:')
+print(np.multiply(a,b))
+print('Divide the two arrays:')
+print(np.divide(a,b))
